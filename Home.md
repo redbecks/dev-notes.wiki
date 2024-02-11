@@ -82,4 +82,8 @@ cd example-app
 ```
 [http://localhost](http://localhost)
 
-
+## First Steps in Laravel
+### Database migration
+```
+php artisan migrate
+```
