@@ -5,6 +5,7 @@
 # xdebug
 - Add `SAIL_XDEBUG_MODE=develop,debug,coverage` to `.env`
 - Add `SAIL_XDEBUG_CONFIG="client_host=<host-ip-address>"` to `.env`
+- Install xdebug helper extension in browser [xdebug Browser Extension](https://xdebug.org/docs/step_debug#web-application)
 
 # Database GUI
 
