@@ -42,7 +42,7 @@ brew upgrade php
 ```
 
 **Install PHP**
-````
+```
 brew install php
 ```
 
@@ -51,6 +51,15 @@ brew install php
 ```
 curl -sS https://getcomposer.org/installer -o composer-setup.php
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
+sudo composer self-update
+composer -v
+```
+### MacOS
+```
+curl -sS https://getcomposer.org/installer | php
+mkdir -p /usr/local/bin
+mv composer.phar /usr/local/bin/composer
+chmod +x /usr/local/bin/composer
 sudo composer self-update
 composer -v
 ```
