@@ -70,7 +70,7 @@ composer -v
 ```
 curl -s "https://laravel.build/example-app?with=mariadb,redis,melisearch,mailpit" | bash
 cd example-app
-./vendor/bin/sail up
+./vendor/bin/sail up -d
 ```
 [http://localhost](http://localhost)
 
@@ -82,11 +82,9 @@ php artisan migrate
 ##FAQ
 ### Open `http://localhost` shows permission error
 **Temp fix**
-- In WSL2 jump into the docker container as root by running this command `vendor/bin/sail root-shell`.
-- Move up one directory `cd...`
-- Recursively change the owner and group of the html folder to sail `chown -R sail:sail html`.
-- Confirm the change `ls -la`. You should see the group and user sail on all the files and folders.
-- Exit the container `exit`.
+- Tear down the containers `./vendor/bin/sail down`.
+- Make sure you are using the Ubuntu user you intend to use `whoami`
+- Add your Ubuntu user to the 'docker' group so you don't have to use sudo for Docker. `usermod -a -G docker myusername`.
 ### There is an another webserver for http://localhost
 **Add in the `.env`**
 `APP_PORT=8080`
