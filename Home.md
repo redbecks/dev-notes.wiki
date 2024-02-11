@@ -22,6 +22,19 @@ composer -v
 ```
 
 ## Create new Laravel project (Sail)
-`curl -s https://laravel.build/example-app | bash`
+### Windows (WSL2)
+```
+curl -s https://laravel.build/example-app | bash
+cd example-app
+./vendor/bin/sail up
+```
+[http://localhost](http://localhost)
+### MacOS
+```
+curl -s "https://laravel.build/example-app" | bash
+cd example-app
+./vendor/bin/sail up
+```
+[http://localhost](http://localhost)
 
 
