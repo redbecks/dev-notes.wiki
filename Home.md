@@ -79,3 +79,11 @@ cd example-app
 ```
 php artisan migrate
 ```
+##FAQ
+### Open `http://localhost` shows permission error
+**Temp fix**
+In WSL2 jump into the docker container as root by running this command `vendor/bin/sail root-shell`.
+Move up one directory `cd...`
+Recursively change the owner and group of the html folder to sail `chown -R sail:sail html`.
+Confirm the change `ls -la`. You should see the group and user sail on all the files and folders.
+Exit the container `exit`.
