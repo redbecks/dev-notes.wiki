@@ -1,5 +1,8 @@
 # Dev Workspace
 
+## Install Docker Desktop
+[Docker Desktop](https://www.docker.com/products/docker-desktop/)
+
 ## Install PHP
 - Current Version 8.3
 ```
@@ -18,3 +21,8 @@ sudo composer self-update
 composer -v
 ```
 
+## Require Sail
+```
+composer require laravel/sail --dev
+
+```
