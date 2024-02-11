@@ -87,3 +87,6 @@ php artisan migrate
 - Recursively change the owner and group of the html folder to sail `chown -R sail:sail html`.
 - Confirm the change `ls -la`. You should see the group and user sail on all the files and folders.
 - Exit the container `exit`.
+### There is an another webserver for http://localhost
+**Add in the `.env`**
+`APP_PORT=8080`
