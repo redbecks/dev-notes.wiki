@@ -67,16 +67,8 @@ composer -v
 ## Create new Laravel project (Sail)
 [Laravel installation](https://laravel.com/docs/10.x/installation)
 [Laravel Sail](https://laravel.com/docs/10.x/sail)
-### Windows (WSL2)
 ```
-curl -s https://laravel.build/example-app | bash
-cd example-app
-./vendor/bin/sail up
-```
-[http://localhost](http://localhost)
-### MacOS
-```
-curl -s "https://laravel.build/example-app" | bash
+curl -s "https://laravel.build/example-app?with=mariadb,redis,melisearch,mailpit" | bash
 cd example-app
 ./vendor/bin/sail up
 ```
