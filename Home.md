@@ -21,8 +21,7 @@ sudo composer self-update
 composer -v
 ```
 
-## Require Sail
-```
-composer require laravel/sail --dev
+## Create new Laravel project (Sail)
+`curl -s https://laravel.build/example-app | bash`
 
-```
+
