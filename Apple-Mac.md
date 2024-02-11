@@ -1,0 +1,1 @@
+[How to Check if Your Mac Is Using an Intel or Apple Silicon Processor](https://www.howtogeek.com/706226/how-to-check-if-your-mac-is-using-an-intel-or-apple-silicon-processor/)
