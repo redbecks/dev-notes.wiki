@@ -84,7 +84,7 @@ php artisan migrate
 **Temp fix**
 - Tear down the containers `./vendor/bin/sail down`.
 - Make sure you are using the Ubuntu user you intend to use `whoami`
-- Add your Ubuntu user to the 'docker' group so you don't have to use sudo for Docker. `usermod -a -G docker myusername`.
+- Add your Ubuntu user to the 'docker' group so you don't have to use sudo for Docker. `sudo usermod -a -G docker myusername`.
 ### There is an another webserver for http://localhost
 **Add in the `.env`**
 `APP_PORT=8080`
