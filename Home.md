@@ -74,6 +74,49 @@ cd example-app
 ```
 [http://localhost](http://localhost)
 
+## Install Git if not
+
+## Install git-flow
+### Ubuntu
+`apt-get install git-flow`
+
+### MacOS
+´brew install git-flow´
+
+### Initial Git push
+```
+cd my/project
+git commit -am "Initial commit"
+git remote add origin git@github.com:username/Project-Name.git
+git push -u origin main
+```
+
+### Prepare for development
+```
+git checkout -b develop
+git push -u origin develop
+```
+
+### Setup git-flow
+```
+git flow init [-d]
+# Which branch should be used for bringing forth production releases?
+#    - develop
+#    - main
+# Branch name for production releases: [main]
+
+# Which branch should be used for integration of the "next release"?
+#    - develop
+# Branch name for "next release" development: [develop]
+
+# How to name your supporting branch prefixes?
+# Feature branches? [feature/]
+# Release branches? [release/]
+# Hotfix branches? [hotfix/]
+# Support branches? [support/]
+# Version tag prefix? []
+```
+
 ## First Steps in Laravel
 ### Database migration
 ```
