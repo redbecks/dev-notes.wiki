@@ -52,7 +52,7 @@ brew install php
 curl -sS https://getcomposer.org/installer -o composer-setup.php
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 sudo composer self-update
-composer -v
+composer -V
 ```
 ### MacOS
 ```
@@ -61,7 +61,7 @@ mkdir -p /usr/local/bin
 mv composer.phar /usr/local/bin/composer
 chmod +x /usr/local/bin/composer
 sudo composer self-update
-composer -v
+composer -V
 ```
 
 ## Create new Laravel project (Sail)
