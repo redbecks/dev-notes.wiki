@@ -68,7 +68,7 @@ composer -V
 [Laravel installation](https://laravel.com/docs/10.x/installation)
 [Laravel Sail](https://laravel.com/docs/10.x/sail)
 ```
-curl -s "https://laravel.build/example-app?with=mariadb,redis,melisearch,mailpit" | bash
+curl -s "https://laravel.build/example-app?with=mariadb,redis,meilisearch,mailpit" | bash
 cd example-app
 ./vendor/bin/sail up -d
 ```
