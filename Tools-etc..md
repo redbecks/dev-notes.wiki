@@ -11,4 +11,8 @@
 
 # PSR-12
 
-# 
+# An was ist zu denken?
+- Welche Datenbank? eg. MariaDB
+- CSS Framework? eg. Tailwind
+- Git?
+- 
